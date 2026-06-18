@@ -1,0 +1,12 @@
+{
+  "name": "health-service",
+  "version": "1.0.0",
+  "description": "A minimal Node.js service exposing a /health endpoint",
+  "type": "module",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test"
+  },
+  "license": "MIT"
+}
